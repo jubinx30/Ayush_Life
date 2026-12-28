@@ -67,7 +67,7 @@ export function AppHeader({
         ) : (
           <Link
             to="/"
-            aria-label="One Step Ahead Homecare Home"
+            aria-label="Ayush Life Healthcare Home"
             className="min-w-0 rounded-xl transition-opacity hover:opacity-90 focus-visible:outline-[#087DBB]"
           >
             <BrandLogo size="md" />

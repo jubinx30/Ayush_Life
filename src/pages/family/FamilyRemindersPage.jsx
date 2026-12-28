@@ -252,7 +252,7 @@ export function FamilyRemindersPage() {
       <div className="flex items-start gap-2 text-[11px] text-[#64748B]">
         <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#087DBB]" aria-hidden="true" />
         <span>
-          Reminders are stored locally and trigger only while the One Step Ahead Homecare web app is open.
+          Reminders are stored locally and trigger only while the Ayush Life Healthcare web app is open.
         </span>
       </div>
 

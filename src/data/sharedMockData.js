@@ -255,7 +255,7 @@ export const SHARED_CONVERSATIONS = {
       id: 'msg-fo-1',
       senderRole: 'office',
       senderName: 'Care Office Support',
-      text: 'Welcome to One Step Ahead Homecare! Let us know anytime if you need to adjust visit timings or care preferences.',
+      text: 'Welcome to Ayush Life Healthcare! Let us know anytime if you need to adjust visit timings or care preferences.',
       timestamp: 'Yesterday, 4:15 PM',
       unread: false,
     },

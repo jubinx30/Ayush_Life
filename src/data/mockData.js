@@ -1,7 +1,7 @@
 import caregiverAvatar from '../assets/caregiver-avatar.jpg';
 
 export const BRAND = {
-  name: 'One Step Ahead Homecare',
+  name: 'Ayush Life Healthcare',
   tagline: 'Compassionate care. Always.',
 };
 
@@ -375,7 +375,7 @@ export const CREDENTIALS_LIST = [
   {
     id: 'cred-3',
     name: 'Identity & Background Verification',
-    issuer: 'One Step Ahead Homecare Trust & Safety',
+    issuer: 'Ayush Life Healthcare Trust & Safety',
     expiryDate: 'Dec 01, 2028',
     daysRemaining: 704,
     status: 'completed',

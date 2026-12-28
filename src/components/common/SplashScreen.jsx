@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import companyLogo from '../../assets/company-logo.png';
-import companyWordmark from '../../assets/company-wordmark.png';
 
 /**
  * Branded splash screen shown on initial app launch with logo,
@@ -31,15 +30,18 @@ export function SplashScreen({ onComplete, durationMs = 2200 }) {
       <div className="flex w-full max-w-[260px] flex-col items-center">
         <img
           src={companyLogo}
-          alt="One Step Ahead Homecare"
+          alt="Ayush Life Healthcare"
           className="h-24 w-auto object-contain select-none"
         />
 
-        <img
-          src={companyWordmark}
-          alt="One Step Ahead Homecare"
-          className="mt-4 h-10 w-auto object-contain select-none"
-        />
+        <div className="mt-4 flex flex-col items-center leading-none select-none">
+          <span className="text-[24px] font-extrabold tracking-tight text-[#1A3586]">
+            AYUSH LIFE
+          </span>
+          <span className="mt-1 text-[11px] font-semibold tracking-[0.34em] text-[#179AD5]">
+            HEALTHCARE
+          </span>
+        </div>
 
         {/* Loading Bar */}
         <div className="mt-8 w-full">

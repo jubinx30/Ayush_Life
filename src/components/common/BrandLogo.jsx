@@ -1,10 +1,8 @@
 import companyLogo from '../../assets/company-logo.png';
-import companyWordmark from '../../assets/company-wordmark.png';
 import { cn } from '../../utils/cn';
 
 /**
- * Official One Step Ahead Homecare logo + wordmark lockup.
- * Both assets use transparent PNGs with object-contain and no background containers.
+ * Official Ayush Life Healthcare logo + wordmark lockup.
  */
 export function BrandLogo({
   showWordmark = true,
@@ -19,31 +17,52 @@ export function BrandLogo({
   };
 
   const wordmarkSizes = {
-    sm: 'h-6 w-auto',
-    md: 'h-7 w-auto',
-    lg: 'h-11 w-auto',
+    sm: {
+      title: 'text-[13px]',
+      sub: 'text-[8px] tracking-[0.26em]',
+    },
+    md: {
+      title: 'text-[15px]',
+      sub: 'text-[9px] tracking-[0.28em]',
+    },
+    lg: {
+      title: 'text-[22px]',
+      sub: 'text-[11px] tracking-[0.32em]',
+    },
   };
+
+  const wm = wordmarkSizes[size] || wordmarkSizes.md;
 
   return (
     <div className={cn('inline-flex flex-col items-start', className)}>
       <div className="inline-flex items-center gap-2">
         <img
           src={companyLogo}
-          alt="One Step Ahead Homecare"
+          alt="Ayush Life Healthcare"
           className={cn(
             'block shrink-0 object-contain select-none',
             iconSizes[size] || iconSizes.md
           )}
         />
         {showWordmark && (
-          <img
-            src={companyWordmark}
-            alt="One Step Ahead Homecare"
-            className={cn(
-              'block shrink-0 object-contain select-none',
-              wordmarkSizes[size] || wordmarkSizes.md
-            )}
-          />
+          <div className="flex flex-col items-center leading-none select-none">
+            <span
+              className={cn(
+                'font-extrabold tracking-tight text-[#1A3586]',
+                wm.title
+              )}
+            >
+              AYUSH LIFE
+            </span>
+            <span
+              className={cn(
+                'mt-0.5 font-semibold text-[#179AD5]',
+                wm.sub
+              )}
+            >
+              HEALTHCARE
+            </span>
+          </div>
         )}
       </div>
       {subtitle && (

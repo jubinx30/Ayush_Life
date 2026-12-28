@@ -150,7 +150,7 @@ export function FamilyPaymentsPage() {
             <div className="flex items-start justify-between border-b border-[#E2ECF5] pb-3">
               <div>
                 <p className="text-xs font-semibold text-[#087DBB]">
-                  One Step Ahead Homecare Billing
+                  Ayush Life Healthcare Billing
                 </p>
                 <h3 className="text-base font-bold text-[#123D70]">
                   Invoice {previewInvoice.id}

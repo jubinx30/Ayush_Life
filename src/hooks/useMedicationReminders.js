@@ -124,7 +124,7 @@ export function useMedicationReminders() {
         const clientName = client?.name || 'Client';
         const formattedTime = formatReminderTime(r.time);
         const occKey = `${r.id}_${dateKey}_${currentHHMM}`;
-        const bodyText = `One Step Ahead Homecare · ${clientName} — ${r.medicationName} (${formattedTime}). It is time for the scheduled medication reminder.`;
+        const bodyText = `Ayush Life Healthcare · ${clientName} — ${r.medicationName} (${formattedTime}). It is time for the scheduled medication reminder.`;
 
         if (
           typeof window !== 'undefined' &&
@@ -132,7 +132,7 @@ export function useMedicationReminders() {
           window.Notification.permission === 'granted'
         ) {
           try {
-            new window.Notification('One Step Ahead Homecare · Medication Reminder', {
+            new window.Notification('Ayush Life Healthcare · Medication Reminder', {
               body: bodyText,
             });
           } catch {

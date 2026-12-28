@@ -29,7 +29,7 @@ export function LandingPage() {
           <BrandLogo size="lg" subtitle={BRAND.tagline} className="mb-5 items-center" />
 
           <h1 className="text-2xl font-bold tracking-tight text-[#123D70] sm:text-3xl">
-            Welcome to One Step Ahead Homecare
+            Welcome to Ayush Life Healthcare
           </h1>
 
           <p className="mt-3 text-base leading-relaxed text-[#64748B] sm:text-lg">
@@ -39,7 +39,7 @@ export function LandingPage() {
 
         {/* Two Profile Selection Cards */}
         <section
-          aria-label="Choose your One Step Ahead Homecare profile"
+          aria-label="Choose your Ayush Life Healthcare profile"
           className="grid w-full grid-cols-1 gap-4"
         >
           {/* Card 1: Caregiver */}
