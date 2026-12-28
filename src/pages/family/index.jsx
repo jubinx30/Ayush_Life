@@ -1,0 +1,12 @@
+export { FamilyCarePage } from './FamilyCarePage';
+export { FamilyCareRecordsPage } from './FamilyCareRecordsPage';
+export { FamilyHomePage } from './FamilyHomePage';
+export { FamilyMessagesPage } from './FamilyMessagesPage';
+export { FamilyMorePage } from './FamilyMorePage';
+export { FamilyNotificationsPage } from './FamilyNotificationsPage';
+export { FamilyPaymentsPage } from './FamilyPaymentsPage';
+export { FamilyProfilePage } from './FamilyProfilePage';
+export { FamilyRemindersPage } from './FamilyRemindersPage';
+export { FamilySettingsPage } from './FamilySettingsPage';
+export { FamilyVisitDetailsPage } from './FamilyVisitDetailsPage';
+export { FamilyVisitsPage } from './FamilyVisitsPage';
